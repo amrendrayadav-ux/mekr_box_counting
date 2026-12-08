@@ -3,6 +3,7 @@ __pycache__/
 logs/
 snapshots/
 *.mp4
+!demo_videos/*.mp4
 *.zip
 runs/
 .DS_Store

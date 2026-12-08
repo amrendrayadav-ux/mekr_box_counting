@@ -16,6 +16,7 @@ Live **5 FPS** warehouse box-loading detection, tracking, and counting pipeline 
 - `best.pt` — Trained YOLOv11n weights (`individualboxontheshoulderorinairbutnotintruck.`).
 - `PRODUCTION_PROMPT.md` — Full production deployment prompt and algorithm specification.
 - `track_and_count.py` — Offline evaluation & annotated video renderer for validation clips.
+- `demo_videos/` — 30-second 5 FPS annotated demo clips showing live tracking and counting.
 
 ## Quickstart
 ```bash
