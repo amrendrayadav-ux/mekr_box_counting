@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+logs/
+snapshots/
+*.mp4
+*.zip
+runs/
+.DS_Store

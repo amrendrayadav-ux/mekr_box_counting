@@ -1,0 +1,28 @@
+{
+  "reference_resolution": {
+    "width": 2560,
+    "height": 1440
+  },
+  "truck_loading_zone": {
+    "x_min": 1150,
+    "y_min": 0,
+    "x_max": 2200,
+    "y_max": 550
+  },
+  "approach_zone": {
+    "start_y_min": 1000
+  },
+  "counting_rules": {
+    "min_hits": 5,
+    "min_upward_dy": 500
+  },
+  "tracker": {
+    "conf_thresh": 0.40,
+    "max_age_frames": 6,
+    "max_dist_px": 280.0,
+    "min_iou": 0.10,
+    "iou_weight": 150.0,
+    "velocity_damping": 0.7
+  },
+  "hot_reload_seconds": 5.0
+}
